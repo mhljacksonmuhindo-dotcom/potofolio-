@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mhl Dev, développeur full-stack</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <b>Mhl Dev</b>
+  <div>
+    <a href="#projets">Projets</a>
+    <a href="#stack">Stack</a>
+    <a href="#contact">Contact</a>
+    <button id="theme" type="button">Changer de thème</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="intro">
+    <h1 class="name" aria-label="Mhl Dev"><span class="w">Mhl</span><span class="w">Dev</span></h1>
+    <p class="role">Développeur full-stack. Je construis <span id="word">des sites web</span></p>
+    <p class="lead">Interface, API et base de données : je conçois tout de bout en bout, et je sais expliquer chaque ligne que j’écris.</p>
+    <div class="btns"><a class="btn main" href="#projets">Voir mes projets</a><a class="btn" href="#contact">Me contacter</a></div>
+  </div>
+  <figure class="photo">
+    <div class="glow"></div>
+    <img src="photo.jpg" alt="Portrait de Mhl" width="480" height="480" onerror="this.parentNode.classList.add('empty');this.remove()">
+    <span class="ph" aria-hidden="true">Mhl</span>
+  </figure>
+</header>
+
+<section id="projets">
+  <h2>Projets </h2>
+  <p class="sub">Tous sont en ligne : clique sur le lien pour les voir fonctionner.</p>
+  <div class="legend">
+    <span>
+      <i class="sw f">
+
+      </i>Front-end</span>
+      <span>
+        <i class="sw b">
+
+      </i>Back-end</span>
+    </div>
+  <div class="cards">
+    <article class="card">
+      <h3>Site e-commerce</h3>
+      <p>Grâce à ce projet, mon client vend ses voitures en ligne sans souci.</p>
+      <div class="tags">
+        <span class="tag f">React</span>
+        <span class="tag b">Node</span>
+        <span class="tag b">MongoDB</span>
+      </div>
+      <a class="visit" href="https://mhlmotors.vercel.app" target="_blank" rel="noopener">Voir le site en ligne </a>
+    </article>
+    <article class="card">
+      <h3>Gestion d’une école</h3>
+      <p>Ce projet a permis de résoudre le problème des dossiers papier de l’école.</p>
+      <div class="tags"><span class="tag f">HTML</span><span class="tag f">JavaScript</span><span class="tag b">Flask</span></div>
+      <a class="visit" href="https://uniluk.netlify.app" target="_blank" rel="noopener">Voir le site en ligne </a>
+    </article>
+    <article class="card">
+      <h3>Formulaire d’inscription en ligne</h3>
+      <p>Authentification et sécurité des données des inscrits.</p>
+      <div class="tags"><span class="tag f">React</span><span class="tag b">Flask</span><span class="tag b">SQLite</span></div>
+      <a class="visit" href="https://uniluk.onrender.com" target="_blank" rel="noopener">Voir le site en ligne </a>
+    </article>
+  </div>
+</section>
+
+<section id="stack">
+  <h2>mes competences deja Maitriser</h2>
+  <p class="sub"></p>
+  <div class="stack">
+    <div class="col"><h3>Front-end</h3>
+      <ul><li>React, hooks, React Router</li><li>JavaScript</li><li>CSS moderne, Tailwind</li><li>Accessibilité et responsive</li></ul></div>
+    <div class="col"><h3>Back-end</h3>
+      <ul><li>Python, Flask, SQLAlchemy</li><li>Node, API REST</li><li>PostgreSQL, SQLite, MongoDB</li></ul></div>
+  </div>
+</section>
+
+
+<section id="contact">
+  <h2>Un projet à construire ?</h2>
+  <p class="sub">Je réponds selon la disponibilité et la taille du projet.</p>
+  <a class="big" href="mailto:mhljacksonmuhindo@gmail.com">mhljacksonmuhindo@gmail.com</a>
+  <p><a href="#">GitHub</a> &nbsp;·&nbsp; <a href="#">LinkedIn</a></p>
+</section>
+
+<footer><span>© 2026 Mhl Dev</span></footer>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>
